@@ -19,7 +19,7 @@
     "assets"
   ],
   "scripts": {
-    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "build": "node init && tsup src/index.ts --format cjs,esm --dts --clean",
     "typecheck": "tsc --noEmit",
     "test": "node --import tsx --test --test-force-exit tests/**/*.test.ts",
     "test:benchmark": "node --import tsx tests/benchmark.test.ts",
@@ -50,6 +50,8 @@
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^22.10.1",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
     "tsup": "^8.3.5",
     "tsx": "^4.19.2",
     "typescript": "^5.7.2"
